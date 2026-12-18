@@ -3,9 +3,9 @@
     "qrdestock-extension@qr-developpement.fr": {
       "updates": [
         {
-          "version": "0.17.30",
-          "update_link": "https://github.com/QR-developpement/qrdestock-extension-releases/releases/download/v0.17.30/qrdestock-extension-0.17.30.xpi",
-          "update_hash": "sha256:4a3f73b7f3e8a4f960d3cca47c766dcf5d2c4ef6afd27300913b3b780cb203fa"
+          "version": "0.17.33",
+          "update_link": "https://github.com/QR-developpement/qrdestock-extension-releases/releases/download/v0.17.33/qrdestock-extension-0.17.33.xpi",
+          "update_hash": "sha256:689cc55139788fe7c6fc3cc3de21e8c959c6cec65e05c2bfdc517d21d03e94e8"
         }
       ]
     }
